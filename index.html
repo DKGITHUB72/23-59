@@ -35,6 +35,10 @@
         <div class="hud-canlar" aria-hidden="true"></div>
         <div class="hud-cubuk" aria-hidden="true"><div class="hud-cubuk-dolu"></div></div>
       </header>
+      <div class="karakter" aria-hidden="true">
+        <div class="yil"><span class="yil-yuz">😤</span><span>2026</span></div>
+        <p class="karakter-balon" hidden></p>
+      </div>
       <div class="oyun-sahnesi">
         <div class="oyun-alani"></div>
         <div class="komut" hidden>
@@ -45,8 +49,31 @@
       </div>
     </section>
     <section id="ekran-ara" class="ekran" hidden></section>
-    <section id="ekran-kazanma" class="ekran" hidden></section>
-    <section id="ekran-kaybetme" class="ekran" hidden></section>
+    <!-- İçlerini js/sonuc.js doldurup açar; ?deneme kendi sonucunu gösterir. -->
+    <section id="ekran-kazanma" class="ekran" hidden>
+      <div class="sonuc" hidden>
+        <div class="sonuc-sahne" aria-hidden="true">
+          <span class="sonuc-kapi">🚪</span>
+          <div class="yil yil-kovuldu"><span class="yil-yuz">😵</span><span>2026</span></div>
+        </div>
+        <h2 class="sonuc-baslik">2026 kapı dışarı edildi!</h2>
+        <p>Hoş geldin 2027!</p>
+        <p class="sonuc-sure"></p>
+        <p class="sonuc-ceza"></p>
+        <button class="buton sonuc-siralama" type="button">Sıralamayı Gör</button>
+        <button class="buton buton-ikincil sonuc-tekrar" type="button">Tekrar Oyna</button>
+      </div>
+    </section>
+    <section id="ekran-kaybetme" class="ekran" hidden>
+      <div class="sonuc" hidden>
+        <div class="sonuc-sahne" aria-hidden="true">
+          <div class="yil"><span class="yil-yuz">😎</span><span>2026</span></div>
+        </div>
+        <h2 class="sonuc-baslik">2026'da kaldın. Ocak'ta tekrar dene. Pardon, senin için Ocak yok.</h2>
+        <p class="sonuc-can"></p>
+        <button class="buton sonuc-tekrar" type="button">Tekrar Dene</button>
+      </div>
+    </section>
     <section id="ekran-siralama" class="ekran" hidden></section>
   </main>
 
