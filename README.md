@@ -74,4 +74,4 @@ Mentör **kod yazmaz**; şu konularda takıma destek olur:
   > **Not:** GitHub Pages şimdiden aktif edilmiştir. Şu an bu rehber sayfası görünür; takım `index.html` dosyasını `main` branch'e eklediği anda canlı oyun otomatik yayına geçer.
 - **Görevler (Issues):** [DKGITHUB72/23-59/issues](https://github.com/DKGITHUB72/23-59/issues)
 - **Kilometre Taşları (Milestones):** [DKGITHUB72/23-59/milestones](https://github.com/DKGITHUB72/23-59/milestones)
-- **Kanban Panosu (Projects):** *(GitHub Project `project` yetkisi onaylandıktan sonra buraya eklenecektir.)*
+- **Kanban Panosu (Projects):** [23:59 — 3 Günlük Hackathon Kanban](https://github.com/users/DKGITHUB72/projects/1)
