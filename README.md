@@ -38,8 +38,8 @@ Teslim tarihi: **26 Aralık 2026 Cumartesi, 23:59**
 
 | Rol | Etiket | Sorumluluk Alanı |
 | --- | --- | --- |
-| **Üye 1 (Çekirdek) — @cerendalgali** | `rol:uye-1-cekirdek` | Klasör yapısı, Vercel canlı yayın, 12 çanlık oyun motoru, 5 sn/90 sn sayaç ve +3 sn ceza mantığı, `DURDUR!` ve `KAP!` mini oyunları, tur entegrasyonu |
-| **Üye 2 (Mini Oyunlar) — @OdIye24** | `rol:uye-2-minigames` | `YAKALA!`, `KES!`, `KOV!` ve `KAÇ!` mini oyunları, zorluk seviyeleri (1. ve 2. geliş), mobil dokunmatik akıcılık |
+| **Ceren (@cerendalgali) — Çekirdek** | `rol:ceren` | Klasör yapısı, Vercel canlı yayın, 12 çanlık oyun motoru, 5 sn/90 sn sayaç ve +3 sn ceza mantığı, `DURDUR!` ve `KAP!` mini oyunları, tur entegrasyonu |
+| **Esma (@OdIye24) — Mini Oyunlar** | `rol:esma` | `YAKALA!`, `KES!`, `KOV!` ve `KAÇ!` mini oyunları, zorluk seviyeleri (1. ve 2. geliş), mobil dokunmatik akıcılık |
 | **Üye 3 (Arayüz & Sıralama) — (3. üye katılınca atanacak)** | `rol:uye-3-arayuz-siralama` | Takma ad ve 8 avatar seçim ekranı, 2026 karakteri ve ara laflar, kazanma/kaybetme ekranları, Supabase canlı sıralama tablosu ve ilk 3 kürsüsü, jüri büyük ekran görünümü ve QR kod |
 | **Tüm Takım** | `rol:tum-takim` | Yerel kurulum, mobil duman testi, 4 kişilik oyuncu testi ve jüri sunumu |
 
