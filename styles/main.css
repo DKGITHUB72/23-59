@@ -2,6 +2,8 @@
   --renk-zemin: #0b1230;
   --renk-yazi: #f7f3e8;
   --renk-vurgu: #ffd166;
+  --renk-soluk: #2b3563;
+  --renk-tehlike: #ff6b6b;
   --bosluk: 16px;
 }
 
@@ -43,4 +45,139 @@ body {
   font-size: clamp(4rem, 26vw, 8rem);
   line-height: 1;
   font-variant-numeric: tabular-nums;
+}
+
+/* Oyun ekranı: HUD üstte sabit, kalan alan mini oyunun. */
+#ekran-oyun {
+  height: 100vh;
+  height: 100dvh;
+  padding-top: max(var(--bosluk), env(safe-area-inset-top));
+  overflow: hidden;
+  /* Hızlı dokunuşta kaydırma, yakınlaştırma ve yazı seçimi olmasın. */
+  touch-action: none;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.hud {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+}
+
+.hud-satir {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-canlar {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 4px;
+}
+
+.hud-canlar span {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--renk-soluk);
+}
+
+.hud-canlar .caldi {
+  background: var(--renk-vurgu);
+}
+
+.hud-canlar .simdi {
+  background: var(--renk-yazi);
+}
+
+.hud-cubuk {
+  height: 16px;
+  border-radius: 8px;
+  background: var(--renk-soluk);
+  overflow: hidden;
+}
+
+.hud-cubuk-dolu {
+  height: 100%;
+  background: var(--renk-vurgu);
+  transform-origin: left;
+}
+
+.hud-cubuk-dolu.az-kaldi {
+  background: var(--renk-tehlike);
+}
+
+.oyun-sahnesi {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+
+.oyun-alani,
+.oyun-kutusu {
+  width: 100%;
+  height: 100%;
+}
+
+.oyun-kutusu {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Komut anında alanı örter; önceki oyundan kalan dokunuş yenisine geçmez. */
+.komut {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--bosluk);
+  background: var(--renk-zemin);
+  text-align: center;
+}
+
+.komut p {
+  margin: 0;
+}
+
+.komut-kelime {
+  color: var(--renk-vurgu);
+  font-size: clamp(3rem, 17vw, 5.5rem);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.komut-ipucu {
+  font-size: 1.25rem;
+}
+
+.komut-ceza {
+  padding: 8px 20px;
+  border-radius: 12px;
+  background: var(--renk-tehlike);
+  color: var(--renk-zemin);
+  font-size: 2.5rem;
+  font-weight: 900;
+}
+
+/* Yalnızca ?deneme akışında kullanılır. */
+.deneme {
+  display: grid;
+  gap: var(--bosluk);
+  align-content: center;
+  height: 100%;
+  text-align: center;
+}
+
+.deneme button {
+  min-height: 64px;
+  font: inherit;
+  font-size: 1.25rem;
 }

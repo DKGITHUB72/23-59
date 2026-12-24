@@ -16,7 +16,24 @@
       <!-- #4: takma ad ve avatar seçimi buraya -->
     </section>
 
-    <section id="ekran-oyun" class="ekran" hidden></section>
+    <section id="ekran-oyun" class="ekran" hidden>
+      <header class="hud">
+        <div class="hud-satir">
+          <span>🔔 <span class="hud-can-yazi">1/12</span></span>
+          <span><span class="hud-toplam">0,0</span> / 90 sn</span>
+        </div>
+        <div class="hud-canlar" aria-hidden="true"></div>
+        <div class="hud-cubuk" aria-hidden="true"><div class="hud-cubuk-dolu"></div></div>
+      </header>
+      <div class="oyun-sahnesi">
+        <div class="oyun-alani"></div>
+        <div class="komut" hidden>
+          <p class="komut-ceza" hidden></p>
+          <p class="komut-kelime"></p>
+          <p class="komut-ipucu"></p>
+        </div>
+      </div>
+    </section>
     <section id="ekran-ara" class="ekran" hidden></section>
     <section id="ekran-kazanma" class="ekran" hidden></section>
     <section id="ekran-kaybetme" class="ekran" hidden></section>
