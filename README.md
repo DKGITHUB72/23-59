@@ -28,7 +28,7 @@ Teslim tarihi: **26 Aralık 2026 Cumartesi, 23:59**
 
 | Gün | Tarih | Ana Hedef |
 | --- | --- | --- |
-| **Gün 1** | 24 Aralık Perşembe | Takım kararları, klasör yapısı, oyun iskeleti, giriş/avatar ekranı, ilk mini oyun (`YAKALA!`), GitHub Pages canlı yayın ve mobil duman testi |
+| **Gün 1** | 24 Aralık Perşembe | Takım kararları, klasör yapısı, oyun iskeleti, giriş/avatar ekranı, ilk mini oyun (`YAKALA!`), Vercel canlı yayın ve mobil duman testi |
 | **Gün 2** | 25 Aralık Cuma | Kalan P0 ve P1 mini oyunlar, 2026 karakteri/lafları, kazanma/kaybetme ekranları, Supabase canlı sıralama/kürsü ve akşam 5–10 kişilik oyuncu testi |
 | **Gün 3** | 26 Aralık Cumartesi | Özellik dondurma (yeni özellik yok!), dengeleme ve kritik hata düzeltmeleri, jüri büyük ekran sıralama modu, QR kod ve final sunumu |
 
@@ -38,7 +38,7 @@ Teslim tarihi: **26 Aralık 2026 Cumartesi, 23:59**
 
 | Rol | Etiket | Sorumluluk Alanı |
 | --- | --- | --- |
-| **Üye 1 (Çekirdek)** | `rol:uye-1-cekirdek` | Klasör yapısı, GitHub Pages canlı yayın, 12 çanlık oyun motoru, 5 sn/90 sn sayaç ve +3 sn ceza mantığı, `DURDUR!` ve `KAP!` mini oyunları, tur entegrasyonu |
+| **Üye 1 (Çekirdek)** | `rol:uye-1-cekirdek` | Klasör yapısı, Vercel canlı yayın, 12 çanlık oyun motoru, 5 sn/90 sn sayaç ve +3 sn ceza mantığı, `DURDUR!` ve `KAP!` mini oyunları, tur entegrasyonu |
 | **Üye 2 (Mini Oyunlar)** | `rol:uye-2-minigames` | `YAKALA!`, `KES!`, `KOV!` ve `KAÇ!` mini oyunları, zorluk seviyeleri (1. ve 2. geliş), mobil dokunmatik akıcılık |
 | **Üye 3 (Arayüz & Sıralama)** | `rol:uye-3-arayuz-siralama` | Takma ad ve 8 avatar seçim ekranı, 2026 karakteri ve ara laflar, kazanma/kaybetme ekranları, Supabase canlı sıralama tablosu ve ilk 3 kürsüsü, jüri büyük ekran görünümü ve QR kod |
 | **Tüm Takım** | `rol:tum-takim` | İlk gün kararları, yerel kurulum, mobil duman testi, 5–10 kişilik oyuncu testi ve jüri sunumu |
@@ -65,13 +65,12 @@ Mentör **kod yazmaz**; şu konularda takıma destek olur:
 - [CONTRIBUTING.md](./CONTRIBUTING.md) — Acemiler için adım adım Git, Branch, PR ve Kanban rehberi
 - [docs/PROJE_OZETI.md](./docs/PROJE_OZETI.md) — Orijinal proje önerisinin yapılandırılmış özeti ve risk tablosu
 - [docs/MIMARI_VE_KONTRAT.md](./docs/MIMARI_VE_KONTRAT.md) — Dosya sorumluluk haritası, mini oyun standart sözleşmesi ve mobil kurallar
-- [docs/DEPLOY_VE_SUPABASE.md](./docs/DEPLOY_VE_SUPABASE.md) — GitHub Pages canlı yayın ve Supabase sıralama kurulum rehberi
+- [docs/DEPLOY_VE_SUPABASE.md](./docs/DEPLOY_VE_SUPABASE.md) — Vercel canlı yayın ve Supabase sıralama kurulum rehberi
 - [docs/TEST_VE_SUNUM.md](./docs/TEST_VE_SUNUM.md) — Mobil test, 5–10 kişilik oyuncu testi ve jüri sunum planı
 
 ### Canlı Web Adresi & GitHub Takip Alanları
 
-- **Canlı Web Adresi (GitHub Pages):** https://dkgithub72.github.io/23-59/
-  > **Not:** GitHub Pages şimdiden aktif edilmiştir. Şu an bu rehber sayfası görünür; takım `index.html` dosyasını `main` branch'e eklediği anda canlı oyun otomatik yayına geçer.
+- **Canlı Web Adresi (Vercel):** *(Issue #23 ile Vercel'e bağlandığında `https://...vercel.app` adresi buraya eklenecektir.)*
 - **Görevler (Issues):** [DKGITHUB72/23-59/issues](https://github.com/DKGITHUB72/23-59/issues)
 - **Kilometre Taşları (Milestones):** [DKGITHUB72/23-59/milestones](https://github.com/DKGITHUB72/23-59/milestones)
 - **Kanban Panosu (Projects):** [23:59 — 3 Günlük Hackathon Kanban](https://github.com/users/DKGITHUB72/projects/1)

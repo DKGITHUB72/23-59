@@ -18,7 +18,7 @@ Bu rehber, 3 günlük hackathon boyunca **birbirinizin işini bozmadan**, çakı
 
 1. **Todo:** Henüz başlanmamış görevler. Önce `oncelik:p0-kritik` etiketli kartları seçin.
 2. **In Progress:** Üzerinde çalıştığınız kartı buraya çekin ve kendinize atayın (Assign). Aynı anda tek bir kartla çalışın.
-3. **Review / Test:** İşiniz bitince GitHub'da Pull Request (PR) açın, kartı buraya çekin ve takım arkadaşınızdan / mentörden gözden geçirmesini isteyin.
+3. **Review / Test:** İşiniz bitince GitHub'da Pull Request (PR) açın, kartı buraya çekin ve takım arkadaşınızdan / mentörden gözden geçirmesini isteyin. PR açıldığında Vercel'in otomatik ürettiği **Preview linkini** telefonda açıp test edin.
 4. **Blocked (Mentör):** Bir yerde takıldıysanız kartı buraya çekin (aşağıdaki 20 dakika kuralına bakın).
 5. **Done:** PR onaylanıp `main` branch'e birleştirildikten (merge) ve canlıda kontrol edildikten sonra kart kapanır.
 

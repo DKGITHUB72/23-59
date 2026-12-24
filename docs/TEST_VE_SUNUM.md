@@ -9,7 +9,7 @@ Bu rehber, 3 günlük hackathonun **test** ve **sunum** aşamalarında izlenecek
 Amaç: İlk çalışan sürümü (giriş + avatar + oyun motoru + `YAKALA!`) **canlı link üzerinden** birkaç farklı telefonda deneyip büyük sürprizleri ilk günden yakalamak.
 
 ### Kontrol Listesi
-- [ ] En az **2 farklı telefonda** (mümkünse 1 Android + 1 iOS) canlı GitHub Pages linki açılıyor.
+- [ ] En az **2 farklı telefonda** (mümkünse 1 Android + 1 iOS) canlı Vercel linki açılıyor.
 - [ ] Sayfa yatay olarak taşmıyor ve gereksiz kaydırma/yakınlaştırma olmuyor.
 - [ ] Takma ad yazıp 8 avatardan biri seçilince klavye kapanıyor ve "Başla" butonu rahatça görünüyor.
 - [ ] `YAKALA!` mini oyununda parmakla kontrol akıcı ve tepkili çalışıyor.
@@ -71,7 +71,7 @@ Amaç: Zorluk, `+3 saniye` ceza ve **90 saniye** üst sınırının adil ve eğl
 ### Hazırlık (Sunumdan 30 Dk Önce)
 - [ ] Büyük ekranda (projeksiyon) **`23:59` Canlı Sıralama & Kürsü** ekranı açık.
 - [ ] Test sırasında girilen gereksiz/uygunsuz deneme kayıtları Supabase panelinden temizlendi (veya istenirse demo için sıfırlandı).
-- [ ] Jüri ve izleyicilerin kolayca okutabileceği **büyük QR kod** hazır (canlı GitHub Pages adresine gidiyor).
+- [ ] Jüri ve izleyicilerin kolayca okutabileceği **büyük QR kod** hazır (canlı Vercel adresine gidiyor).
 - [ ] Takımdan **1 kişi** moderasyon için Supabase **Table Editor** panelini açık tutuyor.
 
 ### Önerilen 3–4 Dakikalık Sunum Sırası

@@ -8,11 +8,11 @@ Bu doküman, 3 kişinin aynı anda çakışma yaşamadan geliştirme yapabilmesi
 
 - **Ön yüz:** Düz HTML + CSS + Vanilla JavaScript (ES Modules)
 - **Canlı sıralama:** Supabase (ücretsiz katman)
-- **Yayınlama (Hosting):** GitHub Pages
+- **Yayınlama (Hosting):** Vercel (ücretsiz Hobby planı — otomatik canlı yayın ve PR Preview linkleri)
 
 **Neden bu seçim?**
 - Derleyici (build tool), paket yöneticisi veya sunucu kurulumu gerektirmez.
-- GitHub Pages doğrudan repo dosyalarını ücretsiz yayınlar.
+- Vercel düz HTML/CSS/JS projeyi hiç ayar gerektirmeden yayınlar ve her PR için otomatik mobil test linki üretir.
 - Acemi bir ekip 3 günde zamanını kurulum sorunlarına değil, oyuna harcar.
 
 > Takım kendi arasında daha iyi bildiği başka bir araç seçerse bu dokümanı güncellemeyi unutmayın.

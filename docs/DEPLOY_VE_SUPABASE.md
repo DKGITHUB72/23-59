@@ -1,21 +1,18 @@
-# Canlı Yayın (GitHub Pages) ve Supabase Sıralama Rehberi
+# Canlı Yayın (Vercel) ve Supabase Sıralama Rehberi
 
 Bu rehber, **23:59** oyununu internete açmak ve canlı sıralama tablosunu kurmak için izlenecek adımları kod yazmadan açıklar.
 
 ---
 
-## 1. GitHub Pages ile Ücretsiz Canlı Yayın (**Aktif Edildi**)
+## 1. Vercel ile Ücretsiz Canlı Yayın (3 Adım)
 
-`DKGITHUB72/23-59` reposu için GitHub Pages (`main` branch, `/ (root)`) ayarı **şimdiden etkinleştirilmiştir**.
+1. [vercel.com](https://vercel.com) adresine gidip GitHub hesabınızla giriş yapın (ücretsiz **Hobby** planı bu hackathon için yeterlidir).
+2. **Add New Project** seçin ve **`DKGITHUB72/23-59`** reposunu içe aktarın (**Framework Preset:** `Other`, Build Command boş) → **Deploy** butonuna basın.
+3. Oluşan `https://...vercel.app` canlı linkini `README.md` dosyasına ve takım sohbetine ekleyin.
 
-- **Canlı Adres:** https://dkgithub72.github.io/23-59/
-- **Şu an ne görünür?** Repoda henüz `index.html` olmadığı için şimdilik bu rehberin `README.md` sayfası yayınlanır.
-- **Oyun nasıl canlıya geçer?** Takım `index.html` dosyasını `main` branch'e merge ettiği anda GitHub Pages **1–2 dakika içinde** siteyi otomatik günceller ve oyun bu adresten tüm telefon ve bilgisayarlarda açılır.
-
-*(İleride kontrol etmek gerekirse: **Settings → Pages → Build and deployment → `main` / `/ (root)`**.)*
-
-### Önemli Not
-- GitHub Pages projenizi alt klasör (`/23-59/`) altında yayınlar. Bu yüzden görsel, stil ve modül yollarında **göreli yollar** kullanın (başında `/` olan kök yollar alt klasörde kırılabilir).
+### Neden Vercel?
+- **PR Preview Linkleri:** Takımdan biri her Pull Request açtığında Vercel o PR için otomatik ayrı bir test linki üretir. `main` branch'i bozmadan arkadaşının değişikliğini direkt telefondan deneyip onaylayabilirsiniz.
+- **Kök dizin ve hızlı yayın:** Site doğrudan kök adresten (`/`) yayınlanır ve `main` branch'e her merge sonrası **10–20 saniye içinde** otomatik güncellenir.
 
 ---
 
@@ -69,7 +66,7 @@ Sunum sırasında büyük ekranda sıralamanın kendiliğinden güncellenmesi i�
 
 ## 3. Sunum Öncesi Hızlı Kontrol Listesi
 
-- [ ] GitHub Pages adresi hem bilgisayarda hem mobilde hatasız açılıyor.
+- [ ] Canlı Vercel adresi hem bilgisayarda hem mobilde hatasız açılıyor.
 - [ ] Test skoru gönderildiğinde `scores` tablosuna düşüyor ve sıralamada görünüyor.
 - [ ] Süreye göre **küçükten büyüğe** (en hızlı 1. sırada) sıralanıyor.
 - [ ] İlk 3 oyuncu kürsüde avatarı, takma adı ve süresiyle doğru görünüyor.
