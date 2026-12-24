@@ -20,3 +20,17 @@ const TUM_OYUNLAR_HAZIR = true;
 
 // Herkes bu sabit sırayı oynar. Her eleman bir çan.
 export const OYUN_SIRASI = TUM_OYUNLAR_HAZIR ? TAM_SURUM : B_PLANI;
+
+export const TAKMA_AD_SINIRI = 12;
+
+// Giriş ekranındaki sırayla. Sıralamaya id kaydedilir, bu yüzden id'ler sonradan değişmesin.
+export const AVATARLAR = [
+  { id: "kardan-adam", ad: "Kardan Adam", emoji: "⛄" },
+  { id: "geyik", ad: "Geyik", emoji: "🦌" },
+  { id: "penguen", ad: "Penguen", emoji: "🐧" },
+  { id: "hindi", ad: "Hindi", emoji: "🦃" },
+  { id: "noel-baba", ad: "Noel Baba", emoji: "🎅" },
+  { id: "noel-anne", ad: "Noel Anne", emoji: "🤶" },
+  { id: "elf", ad: "Elf", emoji: "🧝" },
+  { id: "cam-agaci", ad: "Çam Ağacı", emoji: "🎄" },
+];
