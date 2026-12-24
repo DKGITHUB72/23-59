@@ -1,0 +1,17 @@
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editör ayarları
+.vscode/
+.idea/
+
+# Ortam değişkenleri ve gizli bilgiler
+.env
+.env.local
+.env.*.local
+
+# Paket yöneticisi ve loglar
+node_modules/
+*.log
