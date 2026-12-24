@@ -56,10 +56,6 @@ Yılbaşı gecesi herkes geri sayıma hazır, ama **2026** saati **23:59**'da du
 - Ses efektleri (sessize alma seçeneğiyle)
 - Paylaşılabilir sonuç kartı
 
-### Yarışmadan Sonra (Kapsam Dışı)
-- Kahoot gibi kodla girilen ve herkesin aynı anda başladığı odalar
-- Yeni mini oyunlar ve avatarlar
-
 ---
 
 ## 6. Riskler ve Çözümler

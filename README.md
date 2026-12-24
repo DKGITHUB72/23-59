@@ -57,7 +57,6 @@ Mentör **kod yazmaz**; şu konularda takıma destek olur:
 1. **`oncelik:p0-kritik` — Olmazsa Olmaz MVP:** Takma ad + 8 avatar, oyun motoru, 4 temel mini oyun (`YAKALA!`, `KES!`, `DURDUR!`, `KOV!`), 2026 lafları, kazanma/kaybetme ekranları ve canlı sıralama. *(B Planı: Sadece bu 4 oyun yetişirse her biri 3'er kez gelerek 12 çanı tamamlar.)*
 2. **`oncelik:p1-tam-surum` — Tam İlk Sürüm:** `KAP!` ve `KAÇ!` mini oyunları eklenerek **6 mini oyun × 2 zorluk** (12 çan) tamamlanır.
 3. **`oncelik:p2-vakit-kalirsa` — Vakit Kalırsa:** Ses efektleri (sessize alma butonuyla) ve paylaşılabilir sonuç kartı.
-4. **`kapsam-disi` — Yarışma Sonrası:** Kahoot tarzı oda koduyla eşzamanlı yarışma, yeni mini oyunlar ve ekstra avatar paketleri. **Hackathon süresince başlanmaz.**
 
 ---
 

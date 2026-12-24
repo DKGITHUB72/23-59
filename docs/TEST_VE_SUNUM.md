@@ -78,7 +78,7 @@ Amaç: Zorluk, `+3 saniye` ceza ve **90 saniye** üst sınırının adil ve eğl
 1. **Hikâye ve Problem (30 sn):** *"Yılbaşı gecesi 2026 saati 23:59'da durdurdu. Yeni yılı getirmek için 12 çan gerekiyor."*
 2. **Canlı Deneyim (90–120 sn):** Jüriye QR kodu gösterin; telefonlarından girip avatar seçsinler ve oynasınlar. Büyük ekranda canlı sıralama güncellenirken kürsüyü gösterin.
 3. **Nasıl Yaptık & Tasarım Kararları (45 sn):** 3 gün, 3 kişi, tek bir mini oyun sözleşmesiyle paralel geliştirme, herkese aynı sıra (adil yarış) ve mobil öncelikli tasarım.
-4. **Kapanış (15 sn):** Kazananı tebrik edin ve yarışma sonrası planı (Kahoot tarzı eşzamanlı odalar, yeni oyunlar) kısaca paylaşın.
+4. **Kapanış (15 sn):** Kazananı tebrik edin ve izleyicileri QR kodla rekoru kırmaya davet edin.
 
 ---
 
