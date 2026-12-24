@@ -78,12 +78,3 @@ Bu proje düz HTML, CSS ve JavaScript (ES Modules) ile geliştirilecektir. Bazı
 
 - **Önerilen yöntem:** VS Code kullanıyorsanız **Live Server** eklentisi ile `index.html` dosyasını açın.
 - Alternatif olarak yerel bir statik sunucu aracı kullanabilirsiniz.
-
----
-
-## 7. Günlük Kısa Eşitleme (Stand-up — 5 Dakika)
-
-Her gün öğlen ve akşam 5 dakikalık kısa görüşmede herkes 3 soruya yanıt verir:
-1. Bugün hangi kartı bitirdim?
-2. Şimdi hangi karta geçiyorum?
-3. Beni yavaşlatan veya bloklayan bir şey var mı?

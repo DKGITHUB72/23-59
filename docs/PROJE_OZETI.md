@@ -65,7 +65,7 @@ Yılbaşı gecesi herkes geri sayıma hazır, ama **2026** saati **23:59**'da du
 | İş yetişmez | Önce `YAKALA`, `KES`, `DURDUR` ve `KOV` biter; her biri üç kez gelirse 12 çan yine tamamlanır (B planı) |
 | Telefonda akıcı çalışmaz | İlk mini oyun Perşembe günü birkaç farklı telefonda denenir |
 | Mini oyunlar birbirine uymaz | Herkes aynı oyun iskeletini (kontratını) kullanır: komut, süre, kazandı veya kaybetti |
-| Çok zor veya çok kolay olur | Cuma günü 5–10 kişiye oynatılır; zorluk, ceza ve 90 saniye sınırı ayarlanır |
+| Çok zor veya çok kolay olur | Cuma günü 4 kişiye oynatılır; zorluk, ceza ve 90 saniye sınırı ayarlanır |
 | Sıralamaya uygunsuz ad yazılır | Takma adlar kısa tutulur, uygunsuz olanlar Supabase panelinden silinir |
 
 ---
@@ -74,7 +74,7 @@ Yılbaşı gecesi herkes geri sayıma hazır, ama **2026** saati **23:59**'da du
 
 1. **Çarşamba akşamı (hazırlık):** Fikir oylaması ve görev paylaşımı.
 2. **Perşembe (24 Ara):** Oyun iskeleti öğlene kadar hazır olur. Akşama takma ad/avatar ekranı ve ilk mini oyun biter, site canlıya alınır.
-3. **Cuma (25 Ara):** Diğer mini oyunlar, 2026'nın lafları, final ekranları ve sıralama eklenir. Akşam 5–10 kişiye oynatılır.
+3. **Cuma (25 Ara):** Diğer mini oyunlar, 2026'nın lafları, final ekranları ve sıralama eklenir. Akşam 4 kişiye oynatılır.
 4. **Cumartesi (26 Ara):** Yeni özellik eklenmez; hatalar düzeltilir, sunum hazırlanır ve teslim edilir.
 
 **Sunum fikri:** Jüri QR kodla girer, avatarını seçip oynar. Bitirenler büyük ekrandaki sıralamada canlı görünür.

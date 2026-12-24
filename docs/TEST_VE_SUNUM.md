@@ -22,13 +22,13 @@ Amaç: İlk çalışan sürümü (giriş + avatar + oyun motoru + `YAKALA!`) **c
 
 ---
 
-## 2. Cuma Akşamı — 5–10 Kişilik Gerçek Oyuncu Testi (Gün 2)
+## 2. Cuma Akşamı — 4 Kişilik Gerçek Oyuncu Testi (Gün 2)
 
 Amaç: Zorluk, `+3 saniye` ceza ve **90 saniye** üst sınırının adil ve eğlenceli olup olmadığını görmek.
 
 ### Test Düzeni
 - Her oyuncuya açıklama yapmadan sadece **linki/QR kodu** verin ve sessizce izleyin.
-- Mümkünse 5–10 farklı kişiden en az 1 tam tur oynamalarını isteyin.
+- 4 farklı kişiden en az 1 tam tur oynamalarını isteyin.
 
 ### Kayıt Tablosu (Test Sırasında Doldurun)
 
@@ -38,7 +38,6 @@ Amaç: Zorluk, `+3 saniye` ceza ve **90 saniye** üst sınırının adil ve eğl
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
-| 5 | | | | |
 
 ### Oyunculara Sorulacak 5 Kısa Soru
 1. Hangi oyunda **ne yapacağını anlamadın**?
