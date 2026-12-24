@@ -70,8 +70,9 @@ Mentör **kod yazmaz**; şu konularda takıma destek olur:
 
 ### Canlı Web Adresi & GitHub Takip Alanları
 
-- **Canlı Web Adresi (Vercel):** https://2359-game.vercel.app *(şu an sıfır kod olduğu için `index.html` eklenene kadar 404 döner; `test → main` merge edildiği anda canlı oyun açılır)*
-- **Branch Yapısı:** **`test`** geliştirme/entegrasyon branch'idir; **`main`** ise yalnızca Vercel canlı yayını içindir. Görev PR'ları `test` branch'ine, canlıya çıkışlar `test → main` PR'ı ile açılır.
+- **Canlı Web Adresi (Vercel — `main`):** https://2359-game.vercel.app *(şu an sıfır kod olduğu için `index.html` eklenene kadar 404 döner; `test → main` merge edildiği anda canlı oyun açılır)*
+- **Staging Adresi (`test` branch):** https://2359-game-staging.vercel.app *(geliştirme ve test için; canlıya dokunmaz)*
+- **Branch Yapısı:** **`test`** geliştirme/staging (`2359-game-staging.vercel.app`), **`main`** canlı (`2359-game.vercel.app`) içindir; `gorev/*` branch'leri Vercel'i tetiklemez. Görev PR'ları `test` branch'ine, canlıya çıkışlar `test → main` PR'ı ile açılır.
 - **Görevler (Issues):** [DKGITHUB72/23-59/issues](https://github.com/DKGITHUB72/23-59/issues)
 - **Kilometre Taşları (Milestones):** [DKGITHUB72/23-59/milestones](https://github.com/DKGITHUB72/23-59/milestones)
 - **Kanban Panosu (Projects):** [23:59 — 3 Günlük Hackathon Kanban](https://github.com/users/DKGITHUB72/projects/1)

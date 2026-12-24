@@ -4,13 +4,14 @@ Bu rehber, **23:59** oyununu internete açmak ve canlı sıralama tablosunu kurm
 
 ---
 
-## 1. Canlı Yayın (Vercel — Kurulum Tamamlandı)
+## 1. Canlı Yayın & Staging (Vercel — Kurulum Tamamlandı)
 
-Vercel bağlantısı, `main` production branch'i ve yalnızca `main`'in canlıya çıkması kuralı **mentör tarafından ayarlanmıştır**. Takımın Vercel paneline girmesine gerek yoktur.
+Vercel bağlantısı ve deploy kuralları **mentör tarafından ayarlanmıştır**. Takımın Vercel paneline girmesine gerek yoktur.
 
-- **Canlı Adres:** https://2359-game.vercel.app
+- **Canlı Adres (`main`):** https://2359-game.vercel.app
+- **Staging Adresi (`test`):** https://2359-game-staging.vercel.app
 - **Nasıl çalışır?**
-  1. Tüm geliştirme ve görev PR'ları **`test`** branch'inde yapılır (`test` branch'i canlı siteyi etkilemez).
+  1. Tüm geliştirme ve görev PR'ları **`test`** branch'inde yapılır (`test` yalnızca **staging** adresini günceller, canlıya dokunmaz; `gorev/*` branch'leri Vercel'i tetiklemez).
   2. Canlıya çıkılacak sürüm hazır olduğunda **`test → main`** PR'ı açılır ve mentör tarafından onaylanıp merge edilir.
   3. Merge sonrası **10–20 saniye içinde** https://2359-game.vercel.app otomatik güncellenir.
 
