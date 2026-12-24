@@ -13,7 +13,17 @@
     <!-- Aynı anda tek ekran görünür; diğerlerinde "hidden" durur. -->
     <section id="ekran-giris" class="ekran">
       <h1 class="baslik">23:59</h1>
-      <!-- #4: takma ad ve avatar seçimi buraya -->
+      <!-- Avatarları js/giris.js çizer. -->
+      <form class="giris-form" novalidate>
+        <label class="giris-etiket" for="takma-ad">Takma adın</label>
+        <input id="takma-ad" class="giris-ad" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done">
+        <fieldset class="giris-avatarlar">
+          <legend class="giris-etiket">Avatarını seç</legend>
+          <div class="avatarlar"></div>
+        </fieldset>
+        <p class="giris-uyari" role="alert"></p>
+        <button class="buton" type="submit">Başla</button>
+      </form>
     </section>
 
     <section id="ekran-oyun" class="ekran" hidden>
