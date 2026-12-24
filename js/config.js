@@ -34,3 +34,15 @@ export const AVATARLAR = [
   { id: "elf", ad: "Elf", emoji: "🧝" },
   { id: "cam-agaci", ad: "Çam Ağacı", emoji: "🎄" },
 ];
+
+// 2026'nın geçişlerde sırayla söylediği laflar. Geçiş çok kısa: en fazla 3-4 kelime.
+export const LAFLAR = [
+  "Bir ay daha kalsam?",
+  "Çay soğudu ya!",
+  "Taksitlerim bitmedi!",
+  "Beş dakika daha!",
+  "Montumu bulamadım!",
+  "2027 de kimmiş?",
+  "Daha yeni ısındım!",
+  "Yolluk yapsaydınız!",
+];

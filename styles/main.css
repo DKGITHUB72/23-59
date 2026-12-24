@@ -310,3 +310,111 @@ body {
   font-weight: 700;
   text-align: center;
 }
+
+.buton-ikincil {
+  background: var(--renk-soluk);
+  color: var(--renk-yazi);
+}
+
+/* 2026 karakteri: yüzü olan bir takvim yaprağı. */
+.yil {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 64px;
+  height: 56px;
+  border-top: 8px solid var(--renk-tehlike);
+  border-radius: 10px;
+  background: var(--renk-yazi);
+  color: var(--renk-zemin);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.yil-yuz {
+  font-size: 1.5em;
+}
+
+/* HUD ile oyun alanı arasında kendi şeridinde durur, hiçbir şeyi örtmez. */
+.karakter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: 56px;
+  pointer-events: none;
+}
+
+.karakter-balon {
+  margin: 0;
+  padding: 8px 14px;
+  border-radius: 16px 16px 16px 4px;
+  background: var(--renk-yazi);
+  color: var(--renk-zemin);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+/* Kazanma ve kaybetme ekranları */
+.sonuc {
+  display: grid;
+  gap: var(--bosluk);
+  width: 100%;
+  text-align: center;
+}
+
+.sonuc p {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.sonuc-sahne {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.sonuc-sahne .yil {
+  width: 128px;
+  height: 112px;
+  border-top-width: 16px;
+  border-radius: 20px;
+  font-size: 2rem;
+}
+
+.sonuc-kapi {
+  font-size: 7rem;
+  line-height: 1;
+}
+
+.sonuc-sahne .yil-kovuldu {
+  transform: rotate(100deg);
+  animation: kovul 700ms ease-out;
+}
+
+@keyframes kovul {
+  from {
+    transform: translateX(-120px) rotate(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sonuc-sahne .yil-kovuldu {
+    animation: none;
+  }
+}
+
+.sonuc-baslik {
+  margin: 0;
+  color: var(--renk-vurgu);
+  font-size: 1.75rem;
+  line-height: 1.25;
+}
+
+.sonuc .sonuc-sure {
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
