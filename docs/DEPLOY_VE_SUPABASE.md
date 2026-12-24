@@ -8,11 +8,11 @@ Bu rehber, **23:59** oyununu internete açmak ve canlı sıralama tablosunu kurm
 
 Vercel bağlantısı, `main` production branch'i ve yalnızca `main`'in canlıya çıkması kuralı **mentör tarafından ayarlanmıştır**. Takımın Vercel paneline girmesine gerek yoktur.
 
-- **Canlı Adres:** https://23-59-ten.vercel.app
+- **Canlı Adres:** https://2359-game.vercel.app
 - **Nasıl çalışır?**
   1. Tüm geliştirme ve görev PR'ları **`test`** branch'inde yapılır (`test` branch'i canlı siteyi etkilemez).
   2. Canlıya çıkılacak sürüm hazır olduğunda **`test → main`** PR'ı açılır ve mentör tarafından onaylanıp merge edilir.
-  3. Merge sonrası **10–20 saniye içinde** https://23-59-ten.vercel.app otomatik güncellenir.
+  3. Merge sonrası **10–20 saniye içinde** https://2359-game.vercel.app otomatik güncellenir.
 
 ---
 
