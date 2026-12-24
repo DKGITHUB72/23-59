@@ -68,8 +68,10 @@ Mentör **kod yazmaz**; şu konularda takıma destek olur:
 - [docs/DEPLOY_VE_SUPABASE.md](./docs/DEPLOY_VE_SUPABASE.md) — GitHub Pages canlı yayın ve Supabase sıralama kurulum rehberi
 - [docs/TEST_VE_SUNUM.md](./docs/TEST_VE_SUNUM.md) — Mobil test, 5–10 kişilik oyuncu testi ve jüri sunum planı
 
-### GitHub Takip Alanları
+### Canlı Web Adresi & GitHub Takip Alanları
 
+- **Canlı Web Adresi (GitHub Pages):** https://dkgithub72.github.io/23-59/
+  > **Not:** GitHub Pages şimdiden aktif edilmiştir. Şu an bu rehber sayfası görünür; takım `index.html` dosyasını `main` branch'e eklediği anda canlı oyun otomatik yayına geçer.
 - **Görevler (Issues):** [DKGITHUB72/23-59/issues](https://github.com/DKGITHUB72/23-59/issues)
 - **Kilometre Taşları (Milestones):** [DKGITHUB72/23-59/milestones](https://github.com/DKGITHUB72/23-59/milestones)
 - **Kanban Panosu (Projects):** *(GitHub Project `project` yetkisi onaylandıktan sonra buraya eklenecektir.)*

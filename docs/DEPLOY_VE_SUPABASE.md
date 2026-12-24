@@ -4,19 +4,15 @@ Bu rehber, **23:59** oyununu internete açmak ve canlı sıralama tablosunu kurm
 
 ---
 
-## 1. GitHub Pages ile Ücretsiz Canlı Yayın (3 Adım)
+## 1. GitHub Pages ile Ücretsiz Canlı Yayın (**Aktif Edildi**)
 
-Repo **Public** olduğu için GitHub Pages ücretsiz olarak hemen çalışır.
+`DKGITHUB72/23-59` reposu için GitHub Pages (`main` branch, `/ (root)`) ayarı **şimdiden etkinleştirilmiştir**.
 
-1. GitHub'da **`DKGITHUB72/23-59`** reposunu açın ve üst menüden **Settings** sekmesine girin.
-2. Sol menüden **Pages** bölümünü seçin.
-3. **Build and deployment** altında:
-   - **Source:** `Deploy from a branch`
-   - **Branch:** `main` ve klasör olarak `/ (root)` seçip **Save** butonuna basın.
+- **Canlı Adres:** https://dkgithub72.github.io/23-59/
+- **Şu an ne görünür?** Repoda henüz `index.html` olmadığı için şimdilik bu rehberin `README.md` sayfası yayınlanır.
+- **Oyun nasıl canlıya geçer?** Takım `index.html` dosyasını `main` branch'e merge ettiği anda GitHub Pages **1–2 dakika içinde** siteyi otomatik günceller ve oyun bu adresten tüm telefon ve bilgisayarlarda açılır.
 
-### Beklenen Canlı Adres
-- `https://dkgithub72.github.io/23-59/`
-- İlk yayınlama genellikle **1–2 dakika** sürer. `main` branch'e her PR birleştirildiğinde (merge) site otomatik güncellenir.
+*(İleride kontrol etmek gerekirse: **Settings → Pages → Build and deployment → `main` / `/ (root)`**.)*
 
 ### Önemli Not
 - GitHub Pages projenizi alt klasör (`/23-59/`) altında yayınlar. Bu yüzden görsel, stil ve modül yollarında **göreli yollar** kullanın (başında `/` olan kök yollar alt klasörde kırılabilir).
