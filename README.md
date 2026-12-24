@@ -70,7 +70,7 @@ Mentör **kod yazmaz**; şu konularda takıma destek olur:
 
 ### Canlı Web Adresi & GitHub Takip Alanları
 
-- **Canlı Web Adresi (Vercel):** *(Issue #23 ile Vercel'e bağlandığında `https://...vercel.app` adresi buraya eklenecektir.)*
+- **Canlı Web Adresi (Vercel):** https://23-59-ten.vercel.app *(şu an sıfır kod olduğu için `index.html` eklenene kadar 404 döner; `test → main` merge edildiği anda canlı oyun açılır)*
 - **Branch Yapısı:** **`test`** geliştirme/entegrasyon branch'idir; **`main`** ise yalnızca Vercel canlı yayını içindir. Görev PR'ları `test` branch'ine, canlıya çıkışlar `test → main` PR'ı ile açılır.
 - **Görevler (Issues):** [DKGITHUB72/23-59/issues](https://github.com/DKGITHUB72/23-59/issues)
 - **Kilometre Taşları (Milestones):** [DKGITHUB72/23-59/milestones](https://github.com/DKGITHUB72/23-59/milestones)
