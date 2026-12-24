@@ -4,18 +4,15 @@ Bu rehber, **23:59** oyununu internete açmak ve canlı sıralama tablosunu kurm
 
 ---
 
-## 1. Vercel ile Ücretsiz Canlı Yayın (Sadece `main` Etkilesin)
+## 1. Canlı Yayın (Vercel — Kurulum Tamamlandı)
 
-1. [vercel.com](https://vercel.com) adresine gidip GitHub hesabınızla giriş yapın (ücretsiz **Hobby** planı bu hackathon için yeterlidir).
-2. **Add New Project** seçin ve **`DKGITHUB72/23-59`** reposunu içe aktarın (**Framework Preset:** `Other`, Build Command boş) → **Deploy** butonuna basın.
-3. Oluşan `https://...vercel.app` canlı linkini `README.md` dosyasına ve takım sohbetine ekleyin.
+Vercel bağlantısı, `main` production branch'i ve yalnızca `main`'in canlıya çıkması kuralı **mentör tarafından ayarlanmıştır**. Takımın Vercel paneline girmesine gerek yoktur.
 
-### Sadece `main` Branch Vercel'e Etki Etsin
-Geliştirme sırasında `test` ve `gorev/*` branch'lerinin Vercel'i tetiklemesini engellemek için:
-1. Vercel Dashboard → Proje → **Settings → Git** bölümüne gidin.
-2. **Production Branch** ayarının `main` olduğunu doğrulayın.
-3. **Ignored Build Step** ayarını **Only build production** (veya **Custom** olarak `if [ "$VERCEL_ENV" == "production" ]; then exit 1; else exit 0; fi`) şeklinde kaydedin.
-4. Bu ayardan sonra `test` ve `gorev/*` branch'lerine yapılan push/PR'lar Vercel'de build almaz; **yalnızca `test → main` birleştirmeleri** canlı siteyi **10–20 saniye içinde** günceller.
+- **Canlı Adres:** https://23-59-ten.vercel.app
+- **Nasıl çalışır?**
+  1. Tüm geliştirme ve görev PR'ları **`test`** branch'inde yapılır (`test` branch'i canlı siteyi etkilemez).
+  2. Canlıya çıkılacak sürüm hazır olduğunda **`test → main`** PR'ı açılır ve mentör tarafından onaylanıp merge edilir.
+  3. Merge sonrası **10–20 saniye içinde** https://23-59-ten.vercel.app otomatik güncellenir.
 
 ---
 
