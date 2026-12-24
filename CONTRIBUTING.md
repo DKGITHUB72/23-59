@@ -4,10 +4,10 @@ Bu rehber, 3 günlük hackathon boyunca **birbirinizin işini bozmadan**, çakı
 
 ---
 
-## 1. Altın Kural: `main` Branch'e Doğrudan Push Yok
+## 1. Altın Kural: `main` ve `test` Branch Yapısı
 
-- `main` branch her zaman **çalışır ve canlıya hazır** sürümdür.
-- Her görev (Issue) için kendi branch'inizi açın.
+- **`main` (Canlı / Production):** Yalnızca Vercel canlı yayını içindir. Doğrudan push ve görev PR'ı açılmaz; yalnızca `test` üzerinde doğrulanmış sürümler `test → main` PR'ı ile alınır.
+- **`test` (Geliştirme / Entegrasyon):** Tüm görev branch'leri (`gorev/no-kisa-ad`) `test` branch'inden açılır ve Pull Request'ler **`test` branch'ine** gönderilir.
 - Branch adlandırma formatı: `gorev/ISSUE-NO-kisa-aciklama`
   - Örnek: `gorev/5-yakala-oyunu`
   - Örnek: `gorev/4-giris-avatar-ekrani`
@@ -18,9 +18,9 @@ Bu rehber, 3 günlük hackathon boyunca **birbirinizin işini bozmadan**, çakı
 
 1. **Todo:** Henüz başlanmamış görevler. Önce `oncelik:p0-kritik` etiketli kartları seçin.
 2. **In Progress:** Üzerinde çalıştığınız kartı buraya çekin ve kendinize atayın (Assign). Aynı anda tek bir kartla çalışın.
-3. **Review / Test:** İşiniz bitince GitHub'da Pull Request (PR) açın, kartı buraya çekin ve takım arkadaşınızdan / mentörden gözden geçirmesini isteyin. PR açıldığında Vercel'in otomatik ürettiği **Preview linkini** telefonda açıp test edin.
+3. **Review / Test:** İşiniz bitince GitHub'da **`test` branch'ine** Pull Request (PR) açın, kartı buraya çekin ve takım arkadaşınızdan / mentörden gözden geçirmesini ve yerel testini isteyin.
 4. **Blocked (Mentör):** Bir yerde takıldıysanız kartı buraya çekin (aşağıdaki 20 dakika kuralına bakın).
-5. **Done:** PR onaylanıp `main` branch'e birleştirildikten (merge) ve canlıda kontrol edildikten sonra kart kapanır.
+5. **Done:** PR `test` branch'ine birleştirilip doğrulandıktan (ve canlıya alınacak sürüm `test → main` PR'ı ile geçtikten) sonra kart kapanır.
 
 > **Kural:** Mümkünse her PR'ı açan kişi dışında **1 takım arkadaşı** telefonda veya tarayıcıda hızlıca test edip onaylasın.
 
@@ -30,7 +30,7 @@ Bu rehber, 3 günlük hackathon boyunca **birbirinizin işini bozmadan**, çakı
 
 - **Her mini oyun kendi dosyasında yaşar.** `YAKALA!` üzerinde çalışan kişi sadece kendi oyun dosyasına dokunur.
 - `index.html`, `styles/main.css`, `js/engine.js` ve `js/config.js` gibi **ortak dosyalara** değişiklik yapmadan önce takım sohbetine tek satır yazın (ör. *"Ortak config dosyasına KOV oyununu ekliyorum, 5 dk sürüyor"*).
-- Güne başlamadan ve yeni bir branch açmadan önce mutlaka güncel `main` sürümünü bilgisayarınıza çekin.
+- Güne başlamadan ve yeni bir branch açmadan önce mutlaka güncel `test` sürümünü bilgisayarınıza çekin.
 - Küçük ve sık PR açın. Bir oyun biter bitmez PR açın; 4 oyunu tek bir PR'da biriktirmeyin.
 
 ---
@@ -56,7 +56,7 @@ Hackathonlarda en büyük zaman kaybı aynı hataya 2 saat bakmaktır.
 | --- | --- |
 | Projeyi ilk kez bilgisayarına indirmek | `git clone https://github.com/DKGITHUB72/23-59.git` |
 | Hangi branch'te ve ne durumda olduğunu görmek | `git status` |
-| `main` branch'e geçip en güncel hali çekmek | `git checkout main` ardından `git pull origin main` |
+| `test` branch'e geçip en güncel hali çekmek | `git checkout test` ardından `git pull origin test` |
 | Yeni görev branch'i açıp ona geçmek | `git checkout -b gorev/5-yakala-oyunu` |
 | Yaptığın değişiklikleri kaydetmeye hazırlamak | `git add .` |
 | Değişiklikleri açıklayıcı mesajla kaydetmek | `git commit -m "feat: yakala mini oyunu eklendi"` |

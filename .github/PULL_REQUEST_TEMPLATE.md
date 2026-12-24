@@ -6,6 +6,7 @@ Closes #
 
 ## Kontrol Listesi
 - [ ] `main` yerine kendi branch'imde çalıştım.
+- [ ] Bu PR'ı `test` branch'ine açtım (canlıya çıkış hariç doğrudan `main`'e açmadım).
 - [ ] Değişiklikleri tarayıcıda / Live Server ile denedim.
 - [ ] Mobilde (veya tarayıcı mobil görünümünde 360px genişlikte) test ettim.
 - [ ] Diğer takım arkadaşlarının dosyalarını gereksiz yere değiştirmedim.
