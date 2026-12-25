@@ -259,7 +259,13 @@ body {
   font: inherit;
   font-size: 2.25rem;
   font-weight: 900;
+  cursor: pointer;
   touch-action: none;
+}
+
+.durdur-buton:focus-visible {
+  outline: 3px solid var(--renk-yazi);
+  outline-offset: 3px;
 }
 
 .durdur-buton:active {
