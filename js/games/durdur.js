@@ -8,12 +8,12 @@ const SONUC_MS = 300; // Duran sayaç bu kadar görünür, sonra sonuç bildiril
 // pencereMs: sıfırdan bu kadar önce veya sonra dokunmak kazandırır (sarı dilim).
 const AYARLAR = {
   1: { turMs: 700, pencereMs: 60 },
-  2: { turMs: 500, pencereMs: 40 },
+  2: { turMs: 500, pencereMs: 50 },
 };
 
 // Zorluk 2'nin ilk denemesinde dilim çok kısadır. Kaçıran aynı yerde takılmasın diye
 // tekrarında normale döner. Zorluk 1 oynanınca, yani yeni turda, sıfırlanır.
-const COK_KISA_PENCERE_MS = 25;
+const COK_KISA_PENCERE_MS = 35;
 let cokKisaGeldi = false;
 
 // Sarı dilimin kadrandaki yeri (derece, 0 = saat 12 yönü). Her oynanışta sıradakine
@@ -25,7 +25,7 @@ export default {
   id: "durdur",
   komut: "DURDUR!",
   ipucu: "Tam sıfırda dokun",
-  baslat({ container, difficulty, timeLimitMs, onWin, onLose }) {
+  baslat({ container, difficulty, sureyiDurdur, onWin, onLose }) {
     const { turMs } = AYARLAR[difficulty];
     let { pencereMs } = AYARLAR[difficulty];
     if (difficulty === 1) {
@@ -64,7 +64,8 @@ export default {
     // İbre dilimin tam karşısından başlar: ilk anda gelen dokunuş kazandırmaz
     // ve dilim nerede olursa olsun oraya varma süresi aynıdır.
     function farkHesapla(an) {
-      const gecen = (an - baslangicAni) % turMs;
+      // Dokunuşun anı oyunun başlangıcından önce gelebilir; eksiye düşmesin.
+      const gecen = Math.max(0, an - baslangicAni) % turMs;
       return turMs / 2 - gecen;
     }
 
@@ -85,6 +86,7 @@ export default {
       if (durdu) return;
       durdu = true;
       cancelAnimationFrame(kare);
+      sureyiDurdur(); // Sonuç ekrandayken 5 sn ve 90 sn işlemesin.
 
       const fark = farkHesapla(olay.timeStamp);
       ciz(fark);
@@ -92,10 +94,7 @@ export default {
       const kazandi = Math.abs(fark) <= pencereMs;
       sonuc.textContent = kazandi ? "Yakaladın!" : fark > 0 ? "Erken!" : "Geç!";
       kutu.classList.add(kazandi ? "kazandi" : "kaybetti");
-      // Son anda gelen dokunuşun bildirimi 5 sn sınırına takılmasın diye bekleme kısalır.
-      const kalanSure = timeLimitMs - (performance.now() - baslangicAni) - 50;
-      const bekleme = Math.max(0, Math.min(SONUC_MS, kalanSure));
-      sonucZamanlayici = setTimeout(kazandi ? onWin : onLose, bekleme);
+      sonucZamanlayici = setTimeout(kazandi ? onWin : onLose, SONUC_MS);
     }
 
     // Klavyeden basılan buton pointerdown üretmez, click üretir.

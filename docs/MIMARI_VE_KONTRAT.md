@@ -59,6 +59,7 @@ Tüm mini oyunların motorla sorunsuz çalışması için **aynı sözleşmeye**
 | **Oyun alanı (`container`)** | Mini oyunun kendi elemanlarını içine çizeceği boş DOM alanı |
 | **Zorluk seviyesi (`difficulty`)** | `1` (ilk geliş — daha rahat) veya `2` (ikinci geliş — daha hızlı/zor) |
 | **Süre limiti (`timeLimitMs`)** | Maksimum süre: **5000 ms (5 saniye)** |
+| **Süreyi durdurma (`sureyiDurdur`)** | İsteğe bağlı. Oyuncu hamlesini bitirince süreyi dondurur; oyun sonucu kısaca gösterip ardından `onWin` ya da `onLose` çağırır |
 | **Kazanma bildirimi (`onWin`)** | Oyuncu hedefi başarınca oyun tarafından **en fazla bir kez** çağrılır |
 | **Kaybetme bildirimi (`onLose`)** | Oyuncu hata yapınca oyun tarafından **en fazla bir kez** çağrılır |
 
