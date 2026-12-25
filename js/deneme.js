@@ -1,16 +1,21 @@
 // Motoru mini oyunlar hazır olmadan denemek için: adresin sonuna ?deneme ekle.
 // Hazır oyunlar gerçekten oynanır, eksik olanların yerine iki butonlu sahte oyun gelir.
+// Normal tur da eksik oyunlar için aynı sahte oyunu kullanır.
 
 import { OYUN_SIRASI } from "./config.js";
 import { turuBaslat } from "./engine.js";
 
-export function denemeyiAc(oyunlar, ekranGoster) {
+/** Sırada olup henüz yazılmamış oyunların yerine sahtesini koyar. */
+export function eksikleriTamamla(oyunlar) {
   const hepsi = { ...oyunlar };
   for (const { id } of OYUN_SIRASI) hepsi[id] ??= sahteOyun(id);
+  return hepsi;
+}
 
+export function denemeyiAc(oyunlar, ekranGoster) {
   turuBaslat({
     ekran: ekranGoster("ekran-oyun"),
-    oyunlar: hepsi,
+    oyunlar: eksikleriTamamla(oyunlar),
     bitince: (sonuc) => sonucuGoster(sonuc, () => denemeyiAc(oyunlar, ekranGoster), ekranGoster),
   });
 }
