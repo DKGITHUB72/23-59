@@ -167,6 +167,105 @@ body {
   font-weight: 900;
 }
 
+/* DURDUR! */
+.durdur {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 100%;
+}
+
+/* Sarı dilim başarı aralığıdır; ortası sıfır. */
+.durdur-kadran {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(72vw, 300px, 38vh);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(closest-side, var(--renk-zemin) 80%, transparent 81%),
+    conic-gradient(
+      from calc(var(--hedef-aci) - var(--tolerans-aci)),
+      var(--renk-vurgu) calc(2 * var(--tolerans-aci)),
+      var(--renk-soluk) 0
+    );
+}
+
+.durdur-ibre {
+  position: absolute;
+  inset: 0;
+}
+
+.durdur-ibre::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: calc(50% - 5px);
+  width: 10px;
+  height: calc(10% + 12px);
+  border: 2px solid var(--renk-zemin);
+  border-radius: 5px;
+  background: var(--renk-yazi);
+}
+
+/* Hızlı dönerken gözün takip edebilmesi için kuyruk. */
+.durdur-ibre::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from -70deg, transparent, var(--renk-yazi) 70deg, transparent 0);
+  opacity: 0.6;
+  -webkit-mask: radial-gradient(closest-side, transparent 80%, #000 81%);
+  mask: radial-gradient(closest-side, transparent 80%, #000 81%);
+}
+
+.durdur:is(.kazandi, .kaybetti) .durdur-ibre::after {
+  display: none;
+}
+
+.durdur-sayac {
+  font-size: clamp(4rem, 24vw, 6.5rem);
+  font-weight: 900;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.durdur-sonuc {
+  min-height: 1.2em;
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.durdur.kazandi :is(.durdur-sayac, .durdur-sonuc) {
+  color: var(--renk-vurgu);
+}
+
+.durdur.kaybetti :is(.durdur-sayac, .durdur-sonuc) {
+  color: var(--renk-tehlike);
+}
+
+.durdur-buton {
+  width: 100%;
+  min-height: 96px;
+  border: 0;
+  border-radius: 24px;
+  background: var(--renk-tehlike);
+  color: var(--renk-zemin);
+  font: inherit;
+  font-size: 2.25rem;
+  font-weight: 900;
+  touch-action: none;
+}
+
+.durdur-buton:active {
+  transform: translateY(3px);
+}
+
 /* Yalnızca ?deneme akışında kullanılır. */
 .deneme {
   display: grid;
