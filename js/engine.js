@@ -5,11 +5,14 @@
 //     id: "yakala",
 //     komut: "YAKALA!",
 //     ipucu: "Süsleri sepete topla",   // isteğe bağlı
-//     baslat({ container, difficulty, timeLimitMs, onWin, onLose }) {
+//     baslat({ container, difficulty, timeLimitMs, sureyiDurdur, onWin, onLose }) {
 //       ...
 //       return function cleanup() { ... };
 //     },
 //   };
+//
+// sureyiDurdur isteğe bağlıdır: oyuncu hamlesini bitirdiyse süreyi dondurur, oyun
+// sonucu kısaca gösterebilir. Ardından onWin ya da onLose mutlaka çağrılmalıdır.
 
 import {
   CEZA_MS,
@@ -58,7 +61,13 @@ export function turuBaslat({ ekran, oyunlar, bitince }) {
     container.className = "oyun-kutusu";
     alan.replaceChildren(container);
 
-    const buDeneme = { bitti: false, baslangic: performance.now(), kare: 0, cleanup: null };
+    const buDeneme = {
+      bitti: false,
+      baslangic: performance.now(),
+      durusAni: null,
+      kare: 0,
+      cleanup: null,
+    };
     deneme = buDeneme;
     buDeneme.kare = requestAnimationFrame(sureyiIsle);
 
@@ -66,6 +75,7 @@ export function turuBaslat({ ekran, oyunlar, bitince }) {
       container,
       difficulty: zorluk,
       timeLimitMs: SURE_LIMITI_MS,
+      sureyiDurdur: () => sureyiDurdur(buDeneme),
       onWin: () => sonuclandir(buDeneme, true),
       onLose: () => sonuclandir(buDeneme, false),
     });
@@ -78,7 +88,14 @@ export function turuBaslat({ ekran, oyunlar, bitince }) {
   // Bu denemede geçen süre; 5 sn'yi ve 90 sn'den kalanı aşamaz.
   function gecenMs() {
     const kalan = Math.min(SURE_LIMITI_MS, TOPLAM_LIMIT_MS - toplamMs());
-    return Math.min(performance.now() - deneme.baslangic, kalan);
+    const an = deneme.durusAni ?? performance.now();
+    return Math.min(an - deneme.baslangic, kalan);
+  }
+
+  function sureyiDurdur(buDeneme) {
+    if (buDeneme.bitti || buDeneme.durusAni !== null) return;
+    buDeneme.durusAni = performance.now();
+    cancelAnimationFrame(buDeneme.kare);
   }
 
   function sureyiIsle() {
