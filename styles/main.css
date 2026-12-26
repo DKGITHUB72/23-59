@@ -633,3 +633,120 @@ body {
   font-size: 1.5rem;
   line-height: 1;
 }
+
+.siralama-qr {
+  display: none;
+}
+
+/* Projeksiyon: solda kürsü ve liste, sağda QR. Kaydırma gerekmesin diye ilk 11 görünür.
+   Yükseklik sınırı, yan çevrilmiş telefonları dışarıda bırakır. */
+@media (min-width: 900px) and (min-height: 550px) {
+  #ekran-siralama {
+    display: grid;
+    grid-template:
+      "baslik baslik" auto
+      "uyari uyari" auto
+      "kursu qr" auto
+      "liste qr" 1fr
+      "liste geri" auto
+      / minmax(0, 1fr) min(26vw, 44vh);
+    gap: 2vh 3vw;
+    max-width: none;
+    height: 100vh;
+    padding: 3vh 3vw;
+    font-size: 3.2vh;
+  }
+
+  #ekran-siralama .sonuc-baslik {
+    grid-area: baslik;
+    font-size: 6vh;
+    text-align: center;
+  }
+
+  .siralama-uyari {
+    grid-area: uyari;
+  }
+
+  .siralama-bos,
+  .kursu {
+    grid-area: kursu;
+  }
+
+  .kursu {
+    gap: 1.5vw;
+  }
+
+  .kursu li {
+    min-height: 30vh;
+    padding: 2vh 1vw;
+  }
+
+  .kursu li:nth-child(1) {
+    min-height: 38vh;
+  }
+
+  .kursu li:nth-child(2) {
+    min-height: 34vh;
+  }
+
+  .kursu .skor-avatar {
+    font-size: 10vh;
+  }
+
+  .kursu .skor-ad {
+    font-size: 4vh;
+    line-height: 1.1;
+  }
+
+  .siralama-liste {
+    grid-area: liste;
+    grid-template-rows: repeat(4, auto);
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    align-content: start;
+    gap: 1.2vh 1.5vw;
+  }
+
+  .siralama-liste li {
+    grid-template-columns: 2em 1.5em minmax(0, 1fr) auto;
+    min-height: 7.5vh;
+    padding: 0 1vw;
+    font-size: 2.8vh;
+    line-height: 1.1;
+  }
+
+  .siralama-liste li:nth-child(n + 9) {
+    display: none;
+  }
+
+  .siralama-liste .skor-avatar {
+    font-size: 4vh;
+  }
+
+  .siralama-qr {
+    display: grid;
+    grid-area: qr;
+    gap: 1.5vh;
+    align-content: start;
+  }
+
+  .siralama-qr img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    image-rendering: pixelated;
+  }
+
+  .siralama-qr-cagri {
+    color: var(--renk-vurgu);
+    font-weight: 900;
+  }
+
+  .siralama-qr p:last-child {
+    font-size: 2.4vh;
+  }
+
+  .siralama-geri {
+    grid-area: geri;
+  }
+}
