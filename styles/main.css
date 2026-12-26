@@ -421,6 +421,37 @@ body {
   color: var(--renk-yazi);
 }
 
+/* KAÇ! */
+.kac {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.kac-laf {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.kac-nesne {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+.kac.kazandi .kac-laf {
+  color: var(--renk-vurgu);
+}
+
+.kac.kaybetti .kac-laf {
+  color: var(--renk-tehlike);
+}
+
 /* 2026 karakteri: yüzü olan bir takvim yaprağı. */
 .yil {
   display: grid;
