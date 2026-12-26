@@ -1,10 +1,10 @@
-// Uygulamanın başlangıç dosyası: giriş → oyun → sonuç → tekrar oyna.
-// Sıralama ekranı #11 ile buraya bağlanacak.
+// Uygulamanın başlangıç dosyası: giriş → oyun → sonuç → sıralama → tekrar oyna.
 
 import { denemeyiAc, eksikleriTamamla } from "./deneme.js";
 import { turuBaslat } from "./engine.js";
 import { girisiKur } from "./giris.js";
 import { karakteriKur } from "./karakter.js";
+import { siralamayiKur, skoruKaydet } from "./leaderboard.js";
 import { sonucuGoster } from "./sonuc.js";
 
 import durdur from "./games/durdur.js";
@@ -12,7 +12,7 @@ import durdur from "./games/durdur.js";
 // Biten mini oyun buraya eklenir, ör. { yakala }.
 const OYUNLAR = { durdur };
 
-// { takmaAd, avatar }; #11 sıralamaya kaydederken kullanacak.
+// { takmaAd, avatar }; skor sıralamaya bununla kaydedilir.
 let oyuncu = null;
 
 function ekranGoster(id) {
@@ -25,11 +25,14 @@ function turuOyna() {
   turuBaslat({
     ekran: ekranGoster("ekran-oyun"),
     oyunlar: eksikleriTamamla(OYUNLAR),
-    // #11 gelince siralamayiGor da verilecek; o zamana kadar butonu gizli kalır.
-    bitince: (sonuc) => sonucuGoster({ sonuc, ekranGoster, tekrarOyna: turuOyna }),
+    bitince(sonuc) {
+      sonucuGoster({ sonuc, ekranGoster, tekrarOyna: turuOyna, siralamayiGor });
+      skoruKaydet({ oyuncu, sonuc }); // Yalnızca kazanılan turu kaydeder.
+    },
   });
 }
 
+const siralamayiGor = siralamayiKur(ekranGoster);
 karakteriKur(document.getElementById("ekran-oyun"));
 
 if (new URLSearchParams(location.search).has("deneme")) {
