@@ -4,7 +4,10 @@
 
 Yılbaşı gecesi herkes geri sayıma hazır, ama 2026 saati 23:59'da durdurur. Yeni yılın gelmesi için saatin **12 kez** çalması gerekir. Oyuncu linki açar veya QR kodu okutur, takma adını yazar, avatarını seçer ve yarışır. Herkes aynı oyunları aynı sırayla oynar; en kısa sürede bitiren kürsüye çıkar!
 
-> **Bu repo bir dokümantasyon ve görev yönetim başlangıcıdır.** Mentör kuralı gereği repoda hazır uygulama kodu bulunmaz; tüm oyun kodu takım tarafından 3 gün içinde geliştirilecektir.
+**▶ Oyna:** https://2359-game.vercel.app  
+**🏆 Canlı sıralama (büyük ekran):** https://2359-game.vercel.app/?siralama
+
+Oyun düz HTML, CSS ve JavaScript ile yazıldı; kurulum veya derleme gerektirmez. Skorlar Supabase'de tutulur. Kendi bilgisayarında denemek için repoyu klonlayıp `index.html` dosyasını VS Code Live Server ile aç.
 
 ---
 
@@ -70,7 +73,7 @@ Mentör **kod yazmaz**; şu konularda takıma destek olur:
 
 ### Canlı Web Adresi & GitHub Takip Alanları
 
-- **Canlı Web Adresi (Vercel — `main`):** https://2359-game.vercel.app *(şu an sıfır kod olduğu için `index.html` eklenene kadar 404 döner; `test → main` merge edildiği anda canlı oyun açılır)*
+- **Canlı Web Adresi (Vercel — `main`):** https://2359-game.vercel.app
 - **Staging Adresi (`test` branch):** https://2359-game-staging.vercel.app *(geliştirme ve test için; canlıya dokunmaz)*
 - **Branch Yapısı:** **`test`** geliştirme/staging (`2359-game-staging.vercel.app`), **`main`** canlı (`2359-game.vercel.app`) içindir; `gorev/*` branch'leri Vercel'i tetiklemez. Görev PR'ları `test` branch'ine, canlıya çıkışlar `test → main` PR'ı ile açılır.
 - **Görevler (Issues):** [DKGITHUB72/23-59/issues](https://github.com/DKGITHUB72/23-59/issues)
