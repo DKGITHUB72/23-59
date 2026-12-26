@@ -8,9 +8,10 @@ import { siralamayiKur, skoruKaydet } from "./leaderboard.js";
 import { sonucuGoster } from "./sonuc.js";
 
 import durdur from "./games/durdur.js";
+import yakala from "./games/yakala.js";
 
 // Biten mini oyun buraya eklenir, ör. { yakala }.
-const OYUNLAR = { durdur };
+const OYUNLAR = { durdur , yakala };
 
 // { takmaAd, avatar }; skor sıralamaya bununla kaydedilir.
 let oyuncu = null;
