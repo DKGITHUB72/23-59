@@ -167,6 +167,129 @@ body {
   font-weight: 900;
 }
 
+/* KES! Her satırın tamamı dokunma alanıdır. */
+.kes {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  height: 100%;
+}
+
+.kes-kablo {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-height: 48px;
+  max-height: 88px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--renk-soluk);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.kes-kablo:focus-visible {
+  outline: 3px solid var(--renk-yazi);
+  outline-offset: -3px;
+}
+
+.kes-tel {
+  --bosluk-yari: 0px;
+  flex: 1;
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(
+    100deg,
+    var(--kablo-rengi) calc(45% - var(--bosluk-yari)),
+    transparent 0 calc(45% + var(--bosluk-yari)),
+    var(--kablo-rengi) 0
+  );
+}
+
+.kes-kablo {
+  --kablo-rengi: var(--renk-vurgu);
+}
+
+.kes-kablo:nth-child(3n + 2) {
+  --kablo-rengi: var(--renk-yazi);
+}
+
+.kes-kablo:nth-child(3n) {
+  --kablo-rengi: var(--renk-tehlike);
+}
+
+/* Bozuk kablo renkle değil; kopuk şekil, kıvılcım ve sönük ampulle belli olur. */
+.kes-kablo.bozuk .kes-tel {
+  --bosluk-yari: 14px;
+}
+
+.kes-zorluk-2 .kes-kablo.bozuk .kes-tel {
+  --bosluk-yari: 5px;
+}
+
+.kes-ampul {
+  margin-left: 8px;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.kes-zorluk-1 .bozuk .kes-ampul {
+  filter: grayscale(1) brightness(0.45);
+}
+
+.kes-kivilcim,
+.kes-makas {
+  position: absolute;
+  top: 50%;
+  left: 40%;
+  font-size: 1.75rem;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+  visibility: hidden;
+}
+
+.bozuk .kes-kivilcim {
+  visibility: visible;
+  animation: kes-kivilcim 400ms steps(2, jump-none) infinite;
+}
+
+.kes-zorluk-2 .bozuk .kes-kivilcim {
+  font-size: 1rem;
+  transform: translate(-50%, -110%);
+}
+
+@keyframes kes-kivilcim {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.35;
+  }
+}
+
+.kesildi .kes-kivilcim {
+  visibility: hidden;
+}
+
+.kesildi .kes-makas {
+  visibility: visible;
+}
+
+.kes-kablo.dogru {
+  outline: 4px solid var(--renk-vurgu);
+  outline-offset: -4px;
+}
+
+.kes-kablo.yanlis {
+  outline: 4px solid var(--renk-tehlike);
+  outline-offset: -4px;
+}
+
 /* DURDUR! */
 .durdur {
   display: flex;
