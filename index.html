@@ -23,6 +23,7 @@
         </fieldset>
         <p class="giris-uyari" role="alert"></p>
         <button class="buton" type="submit">Başla</button>
+        <button id="siralama-ac" class="buton buton-ikincil" type="button">Canlı Sıralama</button>
       </form>
     </section>
 
@@ -60,6 +61,7 @@
         <p>Hoş geldin 2027!</p>
         <p class="sonuc-sure"></p>
         <p class="sonuc-ceza"></p>
+        <p class="skor-durumu" role="status"></p>
         <button class="buton sonuc-siralama" type="button">Sıralamayı Gör</button>
         <button class="buton buton-ikincil sonuc-tekrar" type="button">Tekrar Oyna</button>
       </div>
@@ -74,7 +76,15 @@
         <button class="buton sonuc-tekrar" type="button">Tekrar Dene</button>
       </div>
     </section>
-    <section id="ekran-siralama" class="ekran" hidden></section>
+    <!-- Skorları js/leaderboard.js çizer. -->
+    <section id="ekran-siralama" class="ekran" hidden>
+      <h2 class="sonuc-baslik">Canlı Sıralama</h2>
+      <p class="siralama-uyari" role="status"></p>
+      <p class="siralama-bos" hidden>Henüz skor yok. İlk sen ol!</p>
+      <ol class="kursu"></ol>
+      <ol class="siralama-liste"></ol>
+      <button class="buton buton-ikincil siralama-geri" type="button">Geri</button>
+    </section>
   </main>
 
   <script type="module" src="js/main.js"></script>
