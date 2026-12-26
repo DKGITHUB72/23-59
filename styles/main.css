@@ -822,11 +822,23 @@ body {
   line-height: 1.25;
 }
 
-.sonuc .sonuc-sure {
-  font-size: 3.5rem;
-  font-weight: 900;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
+/* Paylaşılabilir sonuç kartı */
+.kart {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.kart-butonlar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.kart-butonlar .buton {
+  padding-inline: 8px;
+  font-size: 1rem;
 }
 
 .sonuc .skor-durumu {
