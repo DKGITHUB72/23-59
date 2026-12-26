@@ -287,6 +287,66 @@ body {
   font-size: 1.25rem;
 }
 
+/* KAP! */
+.kap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bosluk);
+  height: 100%;
+}
+
+.kap-cagri {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--bosluk);
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.kap-hedef {
+  color: var(--renk-vurgu);
+  font-size: 5rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.kap-kart {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: minmax(48px, 120px);
+  align-content: center;
+  gap: 12px;
+  min-height: 0;
+}
+
+.kap-sayi {
+  border: 0;
+  border-radius: 12px;
+  background: var(--renk-yazi);
+  color: var(--renk-zemin);
+  font: inherit;
+  font-size: 2.25rem;
+  font-weight: 900;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.kap-sayi:focus-visible {
+  outline: 3px solid var(--renk-vurgu);
+  outline-offset: 3px;
+}
+
+.kap-sayi.dogru {
+  background: var(--renk-vurgu);
+}
+
+.kap-sayi.yanlis {
+  background: var(--renk-tehlike);
+}
+
 /* Ortak ana buton. */
 .buton {
   width: 100%;
