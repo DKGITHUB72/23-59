@@ -8,9 +8,13 @@ import { siralamayiKur, skoruKaydet } from "./leaderboard.js";
 import { sonucuGoster } from "./sonuc.js";
 
 import durdur from "./games/durdur.js";
+import kac from "./games/kac.js";
+import kap from "./games/kap.js";
+import kes from "./games/kes.js";
+import kov from "./games/kov.js";
 
 // Biten mini oyun buraya eklenir, ör. { yakala }.
-const OYUNLAR = { durdur };
+const OYUNLAR = { kes, durdur, kov, kap, kac };
 
 // { takmaAd, avatar }; skor sıralamaya bununla kaydedilir.
 let oyuncu = null;
