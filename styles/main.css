@@ -171,9 +171,24 @@ body {
 .kes {
   display: flex;
   flex-direction: column;
+  gap: 8px;
+  height: 100%;
+}
+
+.kes-adet {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.kes-kablolar {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   justify-content: center;
   gap: 12px;
-  height: 100%;
+  min-height: 0;
 }
 
 .kes-kablo {
@@ -223,7 +238,7 @@ body {
   --kablo-rengi: var(--renk-tehlike);
 }
 
-/* Bozuk kablo renkle değil; kopuk şekil, kıvılcım ve sönük ampulle belli olur. */
+/* Bozuk kablo renkle değil, kopukluk ve kıvılcımla belli olur; sahteler kopuk değildir. */
 .kes-kablo.bozuk .kes-tel {
   --bosluk-yari: 14px;
 }
@@ -238,11 +253,7 @@ body {
   line-height: 1;
 }
 
-.kes-zorluk-1 .bozuk .kes-ampul {
-  filter: grayscale(1) brightness(0.45);
-}
-
-.kes-kivilcim,
+.kes-isaret,
 .kes-makas {
   position: absolute;
   top: 50%;
@@ -253,17 +264,17 @@ body {
   visibility: hidden;
 }
 
-.bozuk .kes-kivilcim {
+:is(.bozuk, .sahte) .kes-isaret {
   visibility: visible;
-  animation: kes-kivilcim 400ms steps(2, jump-none) infinite;
+  animation: kes-isaret 400ms steps(2, jump-none) infinite;
 }
 
-.kes-zorluk-2 .bozuk .kes-kivilcim {
+.kes-zorluk-2 :is(.bozuk, .sahte) .kes-isaret {
   font-size: 1rem;
   transform: translate(-50%, -110%);
 }
 
-@keyframes kes-kivilcim {
+@keyframes kes-isaret {
   from {
     opacity: 1;
   }
@@ -272,7 +283,7 @@ body {
   }
 }
 
-.kesildi .kes-kivilcim {
+.kes-kablo.kesildi .kes-isaret {
   visibility: hidden;
 }
 
@@ -421,6 +432,7 @@ body {
   position: absolute;
   bottom: 0;
   left: 0;
+  z-index: 1; /* Kapının arkasında kalmasın. */
 }
 
 .kov-sahne::before {
