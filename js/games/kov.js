@@ -5,8 +5,8 @@ const SONUC_MS = 300; // Kovulan 2026 bu kadar görünür, sonra kazanma bildiri
 
 // dokunus: gereken itme. direnc: saniyede geri kazandığı itme.
 const AYARLAR = {
-  1: { dokunus: 12, direnc: 0 },
-  2: { dokunus: 15, direnc: 1.5 },
+  1: { dokunus: 12, direnc: 2 },
+  2: { dokunus: 13, direnc: 2.5 },
 };
 
 // İtildikçe sırayla verdiği tepkiler.
@@ -93,7 +93,7 @@ export default {
     kutu.addEventListener("pointerdown", it);
     buton.addEventListener("click", klavyeyleIt);
     ciz();
-    if (direnc > 0) kare = requestAnimationFrame(diren);
+    kare = requestAnimationFrame(diren);
 
     return function cleanup() {
       bitti = true;

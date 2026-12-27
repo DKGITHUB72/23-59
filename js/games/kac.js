@@ -3,15 +3,18 @@
 const SONUC_MS = 300; // Sonuç bu kadar görünür, sonra bildirilir.
 const PAY_MS = 300; // Motor 5. saniyede kaybettirir; kazanma ondan bu kadar önce gelir.
 
-// aralikMs: iki tabak arası. dususMs: tabağın yukarıdan aşağı inme süresi.
+// aralikMs: iki dalga arası. dususMs: tabağın yukarıdan aşağı inme süresi.
 const AYARLAR = {
-  1: { aralikMs: 750, dususMs: 1500 },
-  2: { aralikMs: 520, dususMs: 1150 },
+  1: { aralikMs: 850, dususMs: 1150 },
+  2: { aralikMs: 680, dususMs: 900 },
 };
 
-// Tabakların düştüğü yerler (alan genişliğinin oranı). Herkes aynı sırayı görür.
-// null: tabak oyuncunun o anki yerine düşer, bu yüzden sabit durmak kazandırmaz.
-const YERLER = [null, 0.2, null, 0.8, null, 0.5];
+const SERIT_SAYISI = 5;
+
+// Dalgalar sırayla gelir; her üçüncüsü 3 tabaklıdır. Sayılar, tabakların oyuncunun
+// bulunduğu şeritten kaç şerit ötede olduğudur. 0 hep vardır: sabit durmak kazandırmaz.
+// En az 2 şerit hep boş kalır, yani kaçacak yer vardır.
+const DALGALAR = [[0], [0, 2], [0, 1, 3], [0, 4], [0], [0, 2, 4]];
 
 const KENAR = 32; // Emojiler 56px; ortaları kenara bundan fazla yaklaşmaz.
 const TEMAS_X = 38;
@@ -56,13 +59,19 @@ export default {
       yerlestir(oyuncu, oyuncuX, oyuncuY);
     }
 
-    function tabakAt(an) {
-      const yer = YERLER[atilan % YERLER.length];
-      const oge = document.createElement("div");
-      oge.className = "kac-nesne";
-      oge.textContent = "🍛";
-      kutu.append(oge);
-      tabaklar.push({ oge, x: yer === null ? oyuncuX : sinirla(genislik * yer), an });
+    // Şeritler iki kenar arasına eşit dağılır.
+    const seritGenisligi = (genislik - 2 * KENAR) / (SERIT_SAYISI - 1);
+
+    function dalgaAt(an) {
+      const oyuncuSeridi = Math.round((oyuncuX - KENAR) / seritGenisligi);
+      for (const otesi of DALGALAR[atilan % DALGALAR.length]) {
+        const oge = document.createElement("div");
+        oge.className = "kac-nesne";
+        oge.textContent = "🍛";
+        kutu.append(oge);
+        const serit = (oyuncuSeridi + otesi) % SERIT_SAYISI;
+        tabaklar.push({ oge, x: KENAR + serit * seritGenisligi, an });
+      }
       atilan += 1;
     }
 
@@ -77,7 +86,7 @@ export default {
 
     function dongu() {
       const gecen = performance.now() - baslangic;
-      if (gecen >= atilan * aralikMs) tabakAt(gecen);
+      if (gecen >= atilan * aralikMs) dalgaAt(gecen);
 
       let degdi = false;
       tabaklar = tabaklar.filter(({ oge, x, an }) => {
