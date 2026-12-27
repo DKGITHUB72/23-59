@@ -30,7 +30,7 @@ function turuOyna() {
     ekran: ekranGoster("ekran-oyun"),
     oyunlar: eksikleriTamamla(OYUNLAR),
     bitince(sonuc) {
-      sonucuGoster({ sonuc, ekranGoster, tekrarOyna: turuOyna, siralamayiGor });
+      sonucuGoster({ sonuc, oyuncu, ekranGoster, tekrarOyna: turuOyna, siralamayiGor });
       skoruKaydet({ oyuncu, sonuc }); // Yalnızca kazanılan turu kaydeder.
     },
   });
