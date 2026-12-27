@@ -12,9 +12,10 @@ import kac from "./games/kac.js";
 import kap from "./games/kap.js";
 import kes from "./games/kes.js";
 import kov from "./games/kov.js";
+import yakala from "./games/yakala.js";
 
 // Biten mini oyun buraya eklenir, ör. { yakala }.
-const OYUNLAR = { kes, durdur, kov, kap, kac };
+const OYUNLAR = { yakala, kes, durdur, kov, kap, kac };
 
 // { takmaAd, avatar }; skor sıralamaya bununla kaydedilir.
 let oyuncu = null;
