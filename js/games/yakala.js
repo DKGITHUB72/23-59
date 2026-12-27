@@ -10,10 +10,10 @@ const YERLER = [0.2, 0.7, 0.4, 0.85, 0.1];
 const HIZLAR = { 1: 0.7, 2: 1 };
 
 export default {
-    id: "yakala",
-    komut: "YAKALA!",
-    ipucu: "Süsleri sepete topla",
-    baslat({ container, difficulty, onWin }) {
+  id: "yakala",
+  komut: "YAKALA!",
+  ipucu: "Süsleri sepete topla",
+  baslat({ container, difficulty, onWin }) {
     const sepet = document.createElement("div");
     sepet.textContent = "🧺";
     sepet.style.position = "absolute";
@@ -25,6 +25,7 @@ export default {
     const sus = document.createElement("div");
     sus.textContent = "⭐";
     sus.style.position = "absolute";
+    sus.style.transform = "translateX(-50%)"; // left artık yıldızın ortasını gösterir.
     sus.style.fontSize = "40px";
 
     const puanYazi = document.createElement("div");
@@ -34,6 +35,7 @@ export default {
     container.append(puanYazi, sepet, sus);
 
     const susHizi = container.clientHeight * HIZLAR[difficulty];
+    const sepetYarisi = sepet.offsetWidth / 2;
     let sepetX = container.clientWidth / 2;
     let puan = 0;
     let sira = 0;
@@ -42,45 +44,47 @@ export default {
     let kare = 0;
     let oncekiAn = performance.now();
 
-    // Sepeti parmağın olduğu yere taşır.
+    // Sepeti parmağın olduğu yere taşır; kenarda yarısı kesilmesin diye sınırlar.
     function sepetiTasi(olay) {
-        const kutu = container.getBoundingClientRect();
-        sepetX = olay.clientX - kutu.left;
-        sepet.style.left = sepetX + "px";
+      const kutu = container.getBoundingClientRect();
+      const parmakX = olay.clientX - kutu.left;
+      sepetX = Math.max(sepetYarisi, Math.min(kutu.width - sepetYarisi, parmakX));
+      sepet.style.left = `${sepetX}px`;
     }
 
     // Yıldızı sıradaki yerden yeniden düşürür.
     function yeniSus() {
-        susX = container.clientWidth * YERLER[sira % YERLER.length];
-        susY = 0;
-        sus.style.left = susX + "px";
-        sira += 1;
+      susX = container.clientWidth * YERLER[sira % YERLER.length];
+      susY = 0;
+      sus.style.left = `${susX}px`;
+      sus.style.top = "0px"; // Bir kare bile eski yerinde görünmesin.
+      sira += 1;
     }
 
     function dongu(an) {
-        const gecen = (an - oncekiAn) / 1000;
-        oncekiAn = an;
+      // İlk karede eksi çıkmasın; ekran takılırsa yıldız sepetin içinden atlamasın.
+      const gecen = Math.min(0.05, Math.max(0, (an - oncekiAn) / 1000));
+      oncekiAn = an;
 
-        susY += susHizi * gecen;
-        sus.style.top = susY + "px";
+      susY += susHizi * gecen;
+      sus.style.top = `${susY}px`;
 
-      // Yıldız 40px, bu yüzden ortası susX + 20.
-        const yukseklikTamam = susY + 40 >= container.clientHeight - 80;
-        const hizaTamam = Math.abs(sepetX - (susX + 20)) < 50;
+      const yukseklikTamam = susY + 40 >= container.clientHeight - 80;
+      const hizaTamam = Math.abs(sepetX - susX) < 50;
 
-        if (yukseklikTamam && hizaTamam) {
-            puan += 1;
+      if (yukseklikTamam && hizaTamam) {
+        puan += 1;
         puanYazi.textContent = `⭐ ${puan}/${HEDEF}`;
         if (puan === HEDEF) {
-            onWin();
-            return;
+          onWin();
+          return;
         }
         yeniSus();
-        } else if (susY > container.clientHeight) {
+      } else if (susY > container.clientHeight) {
         yeniSus();
-        }
+      }
 
-        kare = requestAnimationFrame(dongu);
+      kare = requestAnimationFrame(dongu);
     }
 
     container.addEventListener("pointerdown", sepetiTasi);
@@ -89,12 +93,12 @@ export default {
     kare = requestAnimationFrame(dongu);
 
     return function cleanup() {
-        cancelAnimationFrame(kare);
-        container.removeEventListener("pointerdown", sepetiTasi);
-        container.removeEventListener("pointermove", sepetiTasi);
-        puanYazi.remove();
-        sepet.remove();
-        sus.remove();
+      cancelAnimationFrame(kare);
+      container.removeEventListener("pointerdown", sepetiTasi);
+      container.removeEventListener("pointermove", sepetiTasi);
+      puanYazi.remove();
+      sepet.remove();
+      sus.remove();
     };
-    },
+  },
 };
