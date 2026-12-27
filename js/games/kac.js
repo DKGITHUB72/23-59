@@ -70,7 +70,9 @@ export default {
         oge.textContent = "🍛";
         kutu.append(oge);
         const serit = (oyuncuSeridi + otesi) % SERIT_SAYISI;
-        tabaklar.push({ oge, x: KENAR + serit * seritGenisligi, an });
+        // 0. tabak tam oyuncunun üstüne iner; yoksa geniş ekranda iki şerit arası güvenli kalır.
+        const x = otesi === 0 ? oyuncuX : KENAR + serit * seritGenisligi;
+        tabaklar.push({ oge, x, an });
       }
       atilan += 1;
     }
